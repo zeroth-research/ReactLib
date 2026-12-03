@@ -1,6 +1,6 @@
 name = "ReactLib"
 version = "0.1.0"
-defaultTargets = ["Spec", "Relational"]
+defaultTargets = ["Spec", "Relational", "Stochastic"]
 
 # Specifications: LTL formulas over ω-sequences of states and their
 # semantics (`Spec.LTL`).
@@ -16,6 +16,11 @@ name = "Spec"
 # (`Relational.ProofRules`).
 [[lean_lib]]
 name = "Relational"
+
+# Markov decision processes and their probability measures
+# (`Stochastic.Basic`).
+[[lean_lib]]
+name = "Stochastic"
 
 # Mathlib comes through cslib, at the revision cslib pins. Reactor's
 # generated projects require the same cslib, so the two resolve as one.
