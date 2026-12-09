@@ -7,7 +7,7 @@ The libraries come in two Lake packages, each in its own directory:
 |---------|---------|---------|----------|
 | [`ReactLib`](ReactLib) | `Spec` | `Spec.LTL` | LTL formulas and their semantics |
 | | `Relational` | `Relational.Mat`, `Relational.Basic`, `Relational.ReactiveTS`, `Relational.Module`, `Relational.Semantics`, `Relational.AG.Defs`, `Relational.AG.Lemmas`, `Relational.AG.Traces`, `Relational.AG.Safety`, `Relational.AG.Rule`, `Relational.ProofRules` | matrices, transition systems, reactive transition systems, reactive modules with their composition, semantics, implementation preorder and assume-guarantee rule, proof rules |
-| | `Stochastic` | `Stochastic.Basic`, `Stochastic.Mat`, `Stochastic.ReactiveTS` | Markov decision processes and their probability measures, measurable structure on matrices, the reactive MDP induced by a reactive transition system |
+| | `Stochastic` | `Stochastic.Basic`, `Stochastic.Mat`, `Stochastic.ReactiveTS` | Markov decision processes and their probability measures, measurable structure on matrices and bit vectors, the reactive MDP induced by a reactive transition system |
 | [`LeanAI`](LeanAI) | `LeanAI` | `LeanAI`, `LeanAI.*` | the `ai_solve` tactic and its LLM backends |
 
 Both are pinned to `leanprover/lean4:v4.34.0`. `ReactLib` requires cslib at
