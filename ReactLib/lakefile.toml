@@ -1,6 +1,6 @@
 name = "ReactLib"
 version = "0.1.0"
-defaultTargets = ["Spec", "Relational"]
+defaultTargets = ["Spec", "Relational", "Dataflow"]
 
 # Specifications: LTL formulas over ω-sequences of states and their
 # semantics (`Spec.LTL`).
@@ -16,6 +16,15 @@ name = "Spec"
 # (`Relational.ProofRules`).
 [[lean_lib]]
 name = "Relational"
+
+# Dataflow diagrams as string diagrams: monomials and theories
+# (`Dataflow.Types`, `Dataflow.Theory`), hypergraphs and open hypergraphs
+# over a theory (`Dataflow.Hypergraph.*`, `Dataflow.OpenHypergraph.*`), which
+# form a symmetric monoidal category, their acyclicity and monogamy, and tape
+# diagrams with Boolean branching (`Dataflow.Tape.*`), which form a rig
+# category.
+[[lean_lib]]
+name = "Dataflow"
 
 # Mathlib comes through cslib, at the revision cslib pins. Reactor's
 # generated projects require the same cslib, so the two resolve as one.
