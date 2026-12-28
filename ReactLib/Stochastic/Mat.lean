@@ -5,8 +5,7 @@ import Mathlib.Analysis.Matrix.MeasurableSpace
 
 /-- Singletons of matrices are measurable when singletons of their entries
     are. Mathlib proves this for `m → n → α`, which `Matrix m n α` is by
-    definition, but instance search does not unfold the `def` `Matrix`.
-    To be potentially upstreamed into Mathlib. -/
+    definition, but instance search does not unfold the `def` `Matrix`. -/
 instance Matrix.instMeasurableSingletonClass {m n α : Type*} [Countable m] [Countable n]
     [MeasurableSpace α] [MeasurableSingletonClass α] :
     MeasurableSingletonClass (Matrix m n α) :=
@@ -15,6 +14,5 @@ instance Matrix.instMeasurableSingletonClass {m n α : Type*} [Countable m] [Cou
 -- Below we declare σ-algebras on types for which no default σ-algebra is
 -- provided by Mathlib (or elsewhere).
 
-/-- The discrete σ-algebra on bit vectors, as Mathlib's on `Fin n`.
-    TODO: upstream into Mathlib and remove from here. -/
+/-- The discrete σ-algebra on bit vectors, as Mathlib's on `Fin n`. -/
 instance BitVec.instMeasurableSpace (w : ℕ) : MeasurableSpace (BitVec w) := ⊤
